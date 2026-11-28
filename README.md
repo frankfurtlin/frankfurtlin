@@ -23,12 +23,12 @@ actually live on.
 
 <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/frankfurtlin/dsh-kb/main/docs/review-shots/01-home.png" width="420" alt="dsh-kb"/><br/><sub><b>dsh-kb</b> — reports in, cited answers out</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/frankfurtlin/dsh-wallstreet/main/docs/screenshots/hero.png" width="420" alt="dsh-wallstreet"/><br/><sub><b>dsh-wallstreet</b> — the A-share panel</sub></td>
+    <td align="center"><img src="assets/dsh-kb.png" width="420" alt="dsh-kb"/><br/><sub><b>dsh-kb</b> — reports in, cited answers out</sub></td>
+    <td align="center"><img src="assets/dsh-wallstreet.png" width="420" alt="dsh-wallstreet"/><br/><sub><b>dsh-wallstreet</b> — the A-share panel</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/frankfurtlin/dsh-pet/main/docs/screenshots/hero.png" width="420" alt="dsh-pet"/><br/><sub><b>dsh-pet</b> — a capybara that watches the session</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/frankfurtlin/dsh-creative-studio/main/docs/screenshots/hero.png" width="420" alt="dsh-creative-studio"/><br/><sub><b>dsh-creative-studio</b> — writing, design and logo benches</sub></td>
+    <td align="center"><img src="assets/dsh-pet.png" width="420" alt="dsh-pet"/><br/><sub><b>dsh-pet</b> — a capybara that watches the session</sub></td>
+    <td align="center"><img src="assets/dsh-creative-studio.png" width="420" alt="dsh-creative-studio"/><br/><sub><b>dsh-creative-studio</b> — writing, design and logo benches</sub></td>
   </tr>
 </table>
 
@@ -40,7 +40,7 @@ actually live on.
 | 🖥️ | **[AgentHub](https://github.com/frankfurtlin/AgentHub)** | A floating ball for people who run four AI coding tools at once. It shows which window is waiting for a click, and jumps you there. Windows, MIT. |
 | ⛏️ | **[mixinenhance](https://github.com/frankfurtlin/mixinenhance)** | A vanilla-friendly Minecraft 26.3 / Fabric mod: vein mining, fast leaf decay, auto-sorting containers. The one project here that is played rather than run. |
 
-### Eleven plugins inside the harness
+### Ten plugins inside the harness
 
 | Plugin | What it does |
 |---|---|
@@ -52,8 +52,7 @@ actually live on.
 | [dsh-wallstreet](https://github.com/frankfurtlin/dsh-wallstreet) | A-share market panel: indices, breadth, turnover, valuation. |
 | [dsh-tavern](https://github.com/frankfurtlin/dsh-tavern) | Character-card writing and roleplay. |
 | [dsh-ziwei](https://github.com/frankfurtlin/dsh-ziwei) | Zi Wei Dou Shu charting, read by the agent. |
-| [dsh-game](https://github.com/frankfurtlin/dsh-game) | Poker and mahjong with live win-rate and shanten maths. |
-| [dsh-bartending](https://github.com/frankfurtlin/dsh-bartending) | Classic cocktail recipes and ratios. |
+| [dsh-fun](https://github.com/frankfurtlin/dsh-fun) | One panel, three tabs — poker, mahjong, bartending — plus an AI coach that reads the current table. |
 | [dsh-skin](https://github.com/frankfurtlin/dsh-skin) | Theme tokens and visual primitives for the rest of the set. |
 
 ### How I build
