@@ -15,10 +15,13 @@
 
 ### What I'm building
 
-Most of my work is one thing: **DSH** (DeepSeek Harness), a self-hosted agent harness I run on my
-own server. The projects below turn it from a web page into something that can reach the devices in
-my room — a phone, a real browser, a pet on the desktop — and turn the server into the machine I
-actually live on.
+Most of my work is one thing: **[DSH](https://github.com/deepseek-ai/deepseek-harness)** (DeepSeek
+Harness), the plugin-based agent harness I run on my own server. The projects below turn it from a
+web page into something that can reach the devices in my room — a phone, a real browser, a pet on
+the desktop — and turn the server into the machine I actually live on.
+
+**New here?** Install the harness first, then add one plugin. `dsh-pet` is the smallest to try —
+a host module and one client file, no config: [install steps](https://github.com/frankfurtlin/dsh-pet#install).
 
 <div align="center">
 
@@ -43,18 +46,18 @@ actually live on.
 
 ### Ten plugins inside the harness
 
-| Plugin | What it does |
-|---|---|
-| [dsh-gate](https://github.com/frankfurtlin/dsh-gate) | A single-user password gate in front of the harness — session cookies, SSE/WebSocket passthrough, settings inside DSH itself. |
-| [dsh-kb](https://github.com/frankfurtlin/dsh-kb) | Knowledge base: hybrid search, a co-occurrence graph, and a wiki the model writes itself. |
-| [dsh-webpilot](https://github.com/frankfurtlin/dsh-webpilot) | A real Chrome inside the host, driven by the agent; a login wall is handed to the human and picked up afterwards. |
-| [dsh-pet](https://github.com/frankfurtlin/dsh-pet) | A capybara on the desktop that reacts to session state — approvals first, thinking second. |
-| [dsh-creative-studio](https://github.com/frankfurtlin/dsh-creative-studio) | Writing, design and logo benches in a single panel. |
-| [dsh-wallstreet](https://github.com/frankfurtlin/dsh-wallstreet) | A-share market panel: indices, breadth, turnover, valuation. |
-| [dsh-tavern](https://github.com/frankfurtlin/dsh-tavern) | Character-card writing and roleplay. |
-| [dsh-ziwei](https://github.com/frankfurtlin/dsh-ziwei) | Zi Wei Dou Shu charting, read by the agent. |
-| [dsh-fun](https://github.com/frankfurtlin/dsh-fun) | One panel, three tabs — poker, mahjong, bartending — plus an AI coach that reads the current table. |
-| [dsh-skin](https://github.com/frankfurtlin/dsh-skin) | Theme tokens and visual primitives for the rest of the set. |
+| Plugin | What it does | CI |
+|---|---|---|
+| [dsh-gate](https://github.com/frankfurtlin/dsh-gate) | A single-user password gate in front of the harness — session cookies, SSE/WebSocket passthrough, settings inside DSH itself. | [![CI](https://github.com/frankfurtlin/dsh-gate/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-gate/actions/workflows/ci.yml) |
+| [dsh-kb](https://github.com/frankfurtlin/dsh-kb) | Knowledge base: hybrid search, a co-occurrence graph, and a wiki the model writes itself. | [![CI](https://github.com/frankfurtlin/dsh-kb/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-kb/actions/workflows/ci.yml) |
+| [dsh-webpilot](https://github.com/frankfurtlin/dsh-webpilot) | A real Chrome inside the host, driven by the agent; a login wall is handed to the human and picked up afterwards. | [![CI](https://github.com/frankfurtlin/dsh-webpilot/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-webpilot/actions/workflows/ci.yml) |
+| [dsh-pet](https://github.com/frankfurtlin/dsh-pet) | A capybara on the desktop that reacts to session state — approvals first, thinking second. | [![CI](https://github.com/frankfurtlin/dsh-pet/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-pet/actions/workflows/ci.yml) |
+| [dsh-creative-studio](https://github.com/frankfurtlin/dsh-creative-studio) | Writing, design and logo benches in a single panel. | [![CI](https://github.com/frankfurtlin/dsh-creative-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-creative-studio/actions/workflows/ci.yml) |
+| [dsh-wallstreet](https://github.com/frankfurtlin/dsh-wallstreet) | A-share market panel: indices, breadth, turnover, valuation. | [![CI](https://github.com/frankfurtlin/dsh-wallstreet/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-wallstreet/actions/workflows/ci.yml) |
+| [dsh-tavern](https://github.com/frankfurtlin/dsh-tavern) | Character-card writing and roleplay. | [![CI](https://github.com/frankfurtlin/dsh-tavern/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-tavern/actions/workflows/ci.yml) |
+| [dsh-ziwei](https://github.com/frankfurtlin/dsh-ziwei) | Zi Wei Dou Shu charting, read by the agent. | [![CI](https://github.com/frankfurtlin/dsh-ziwei/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-ziwei/actions/workflows/ci.yml) |
+| [dsh-fun](https://github.com/frankfurtlin/dsh-fun) | One panel, three tabs — poker, mahjong, bartending — plus an AI coach that reads the current table. | [![CI](https://github.com/frankfurtlin/dsh-fun/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-fun/actions/workflows/ci.yml) |
+| [dsh-skin](https://github.com/frankfurtlin/dsh-skin) | Theme tokens and visual primitives for the rest of the set. | [![CI](https://github.com/frankfurtlin/dsh-skin/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-skin/actions/workflows/ci.yml) |
 
 ### How I build
 
@@ -80,6 +83,6 @@ actually live on.
 ---
 
 <div align="center">
-  <sub>Everything here assumes you run your own server. No accounts, no telemetry.
+  <sub>Everything here assumes you run your own server.
   · <a href="https://frankfurtlin.top">frankfurtlin.top</a></sub>
 </div>
