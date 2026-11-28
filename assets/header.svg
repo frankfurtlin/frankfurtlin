@@ -2,7 +2,7 @@
   <style>
     text { font-family: ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, Consolas, monospace; }
   </style>
-  <text x="450" y="34" text-anchor="middle" fill="#e6edf3" font-size="24" font-weight="700" letter-spacing="0.5">Frankfurtlin</text>
-  <text x="450" y="66" text-anchor="middle" fill="#9ca3af" font-size="17" letter-spacing="0.3">Tools for DeepSeek Harness</text>
-  <text x="450" y="94" text-anchor="middle" fill="#6e7681" font-size="13" letter-spacing="0.2">Self-hosted, no telemetry</text>
+  <text x="450" y="34" text-anchor="middle" fill="#57606a" font-size="24" font-weight="700" letter-spacing="0.5">Frankfurtlin</text>
+  <text x="450" y="66" text-anchor="middle" fill="#6e7681" font-size="17" letter-spacing="0.3">Tools for DeepSeek Harness</text>
+  <text x="450" y="94" text-anchor="middle" fill="#8b949e" font-size="13" letter-spacing="0.2">Self-hosted, no telemetry</text>
 </svg>
