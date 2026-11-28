@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="482" height="20" viewBox="0 0 482 20" role="img" aria-label="DSH: DeepSeek Harness — Android / Flutter — self-hosted, no telemetry">
+  <style>text { font-family: ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, Consolas, monospace; font-weight: 600; }</style>
+  <g transform="translate(0.0,0)">
+    <rect width="35.8" height="20" fill="#161b22"/>
+    <rect x="35.8" width="121.6" height="20" fill="#6e7681"/>
+    <text x="17.9" y="14" text-anchor="middle" fill="#c9d1d9" font-size="11">DSH</text>
+    <text x="96.6" y="14" text-anchor="middle" fill="#ffffff" font-size="11">DeepSeek Harness</text>
+  </g>
+  <g transform="translate(165.4,0)">
+    <rect width="62.2" height="20" fill="#161b22"/>
+    <rect x="62.2" width="62.2" height="20" fill="#6e7681"/>
+    <text x="31.1" y="14" text-anchor="middle" fill="#c9d1d9" font-size="11">Android</text>
+    <text x="93.3" y="14" text-anchor="middle" fill="#ffffff" font-size="11">Flutter</text>
+  </g>
+  <g transform="translate(297.8,0)">
+    <rect width="88.6" height="20" fill="#161b22"/>
+    <rect x="88.6" width="95.2" height="20" fill="#6e7681"/>
+    <text x="44.3" y="14" text-anchor="middle" fill="#c9d1d9" font-size="11">self-hosted</text>
+    <text x="136.2" y="14" text-anchor="middle" fill="#ffffff" font-size="11">no telemetry</text>
+  </g>
+</svg>

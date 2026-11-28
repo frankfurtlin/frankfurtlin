@@ -1,11 +1,9 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1200&color=9CA3AF&center=true&vCenter=true&width=900&lines=Frankfurtlin;Tools+for+DeepSeek+Harness;Self-hosted%2C+no+telemetry" alt="typing"/>
+<img src="assets/header.svg" width="680" alt="Frankfurtlin — Tools for DeepSeek Harness — Self-hosted, no telemetry"/>
 
 <p>
-  <img src="https://img.shields.io/badge/DSH-DeepSeek%20Harness-6e7681?style=flat-square&labelColor=161b22" alt="DSH"/>
-  <img src="https://img.shields.io/badge/Android-Flutter-6e7681?style=flat-square&labelColor=161b22" alt="Flutter"/>
-  <img src="https://img.shields.io/badge/self--hosted-no%20telemetry-6e7681?style=flat-square&labelColor=161b22" alt="self-hosted"/>
+  <img src="assets/badges.svg" height="20" alt="DSH · DeepSeek Harness — Android / Flutter — self-hosted, no telemetry"/>
 </p>
 
 </div>
