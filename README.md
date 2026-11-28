@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="assets/header.svg" width="680" alt="Frankfurtlin — Tools for DeepSeek Harness — Self-hosted, no telemetry"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="680" alt="Frankfurtlin — Tools for DeepSeek Harness — Self-hosted, no telemetry">
+</picture>
 
 <p>
   <img src="assets/badges.svg" height="20" alt="DSH · DeepSeek Harness — Android / Flutter — self-hosted, no telemetry"/>
