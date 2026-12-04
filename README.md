@@ -44,7 +44,7 @@ a host module and one client file, no config: [install steps](https://github.com
 | 🖥️ | **[AgentHub](https://github.com/frankfurtlin/AgentHub)** | A floating ball for people who run four AI coding tools at once. It shows which window is waiting for a click, and jumps you there. Windows, MIT. |
 | ⛏️ | **[mixinenhance](https://github.com/frankfurtlin/mixinenhance)** | A vanilla-friendly Minecraft 26.3 / Fabric mod: vein mining, fast leaf decay, auto-sorting containers. The one project here that is played rather than run. |
 
-### Ten plugins inside the harness
+### Nine plugins inside the harness
 
 | Plugin | What it does | CI |
 |---|---|---|
@@ -54,10 +54,17 @@ a host module and one client file, no config: [install steps](https://github.com
 | [dsh-pet](https://github.com/frankfurtlin/dsh-pet) | A capybara on the desktop that reacts to session state — approvals first, thinking second. | [![CI](https://github.com/frankfurtlin/dsh-pet/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-pet/actions/workflows/ci.yml) |
 | [dsh-creative-studio](https://github.com/frankfurtlin/dsh-creative-studio) | Writing, design and logo benches in a single panel. | [![CI](https://github.com/frankfurtlin/dsh-creative-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-creative-studio/actions/workflows/ci.yml) |
 | [dsh-wallstreet](https://github.com/frankfurtlin/dsh-wallstreet) | A-share market panel: indices, breadth, turnover, valuation. | [![CI](https://github.com/frankfurtlin/dsh-wallstreet/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-wallstreet/actions/workflows/ci.yml) |
-| [dsh-tavern](https://github.com/frankfurtlin/dsh-tavern) | Character-card writing and roleplay. | [![CI](https://github.com/frankfurtlin/dsh-tavern/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-tavern/actions/workflows/ci.yml) |
 | [dsh-ziwei](https://github.com/frankfurtlin/dsh-ziwei) | Zi Wei Dou Shu charting, read by the agent. | [![CI](https://github.com/frankfurtlin/dsh-ziwei/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-ziwei/actions/workflows/ci.yml) |
 | [dsh-fun](https://github.com/frankfurtlin/dsh-fun) | One panel, three tabs — poker, mahjong, bartending — plus an AI coach that reads the current table. | [![CI](https://github.com/frankfurtlin/dsh-fun/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-fun/actions/workflows/ci.yml) |
 | [dsh-skin](https://github.com/frankfurtlin/dsh-skin) | Theme tokens and visual primitives for the rest of the set. | [![CI](https://github.com/frankfurtlin/dsh-skin/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-skin/actions/workflows/ci.yml) |
+
+### Archived
+
+One project is here read-only: **[dsh-tavern](https://github.com/frankfurtlin/dsh-tavern)**
+(character-card roleplay, archived 2026-12-04). It worked, it just never got used — while it kept
+two systemd services, a Postgres instance and a vendored upstream app alive. Keeping the code is
+cheap; keeping the stack running was not. Better to say so than to leave a dead panel pretending
+to be maintained.
 
 ### How I build
 
