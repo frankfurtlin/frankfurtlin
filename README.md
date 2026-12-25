@@ -32,7 +32,7 @@ a host module and one client file, no config: [install steps](https://github.com
   </tr>
   <tr>
     <td align="center"><img src="assets/dsh-pet.png" width="420" alt="dsh-pet"/><br/><sub><b>dsh-pet</b> — a capybara that watches the session</sub></td>
-    <td align="center"><img src="assets/dsh-enhance.png" width="420" alt="dsh-enhance"/><br/><sub><b>dsh-enhance</b> — dotfiles visible, more previews</sub></td>
+    <td align="center"><img src="assets/dsh-enhance.png" width="420" alt="dsh-enhance"/><br/><sub><b>dsh-enhance</b> — a dotfiles switch, more previews</sub></td>
   </tr>
 </table>
 
@@ -48,7 +48,7 @@ a host module and one client file, no config: [install steps](https://github.com
 
 | Plugin | What it does | CI |
 |---|---|---|
-| [dsh-enhance](https://github.com/frankfurtlin/dsh-enhance) | Dotfiles by default in the right-Sidebar file tree, plus native previews for audio, video, fonts, AVIF/JFIF/APNG images and ZIP/JAR archives. | [![CI](https://github.com/frankfurtlin/dsh-enhance/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-enhance/actions/workflows/ci.yml) |
+| [dsh-enhance](https://github.com/frankfurtlin/dsh-enhance) | A dotfiles switch in the right-Sidebar files header (off by default, remembered in localStorage), plus native previews for audio, video, fonts, AVIF/JFIF/APNG images and ZIP/JAR archives. | [![CI](https://github.com/frankfurtlin/dsh-enhance/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-enhance/actions/workflows/ci.yml) |
 | [dsh-gate](https://github.com/frankfurtlin/dsh-gate) | A single-user password gate in front of the harness — session cookies, SSE/WebSocket passthrough, settings inside DSH itself. | [![CI](https://github.com/frankfurtlin/dsh-gate/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-gate/actions/workflows/ci.yml) |
 | [dsh-kb](https://github.com/frankfurtlin/dsh-kb) | Knowledge base: hybrid search, a co-occurrence graph, and a wiki the model writes itself. | [![CI](https://github.com/frankfurtlin/dsh-kb/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-kb/actions/workflows/ci.yml) |
 | [dsh-webpilot](https://github.com/frankfurtlin/dsh-webpilot) | A real Chrome inside the host, driven by the agent; a login wall is handed to the human and picked up afterwards. | [![CI](https://github.com/frankfurtlin/dsh-webpilot/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-webpilot/actions/workflows/ci.yml) |
