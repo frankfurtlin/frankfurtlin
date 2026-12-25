@@ -32,7 +32,7 @@ a host module and one client file, no config: [install steps](https://github.com
   </tr>
   <tr>
     <td align="center"><img src="assets/dsh-pet.png" width="420" alt="dsh-pet"/><br/><sub><b>dsh-pet</b> — a capybara that watches the session</sub></td>
-    <td align="center"><img src="assets/dsh-creative-studio.png" width="420" alt="dsh-creative-studio"/><br/><sub><b>dsh-creative-studio</b> — writing, design and logo benches</sub></td>
+    <td align="center"><img src="assets/dsh-enhance.png" width="420" alt="dsh-enhance"/><br/><sub><b>dsh-enhance</b> — dotfiles visible, more previews</sub></td>
   </tr>
 </table>
 
@@ -44,27 +44,26 @@ a host module and one client file, no config: [install steps](https://github.com
 | 🖥️ | **[AgentHub](https://github.com/frankfurtlin/AgentHub)** | A floating ball for people who run four AI coding tools at once. It shows which window is waiting for a click, and jumps you there. Windows, MIT. |
 | ⛏️ | **[mixinenhance](https://github.com/frankfurtlin/mixinenhance)** | A vanilla-friendly Minecraft 26.3 / Fabric mod: vein mining, fast leaf decay, auto-sorting containers. The one project here that is played rather than run. |
 
-### Nine plugins inside the harness
+### Seven plugins inside the harness
 
 | Plugin | What it does | CI |
 |---|---|---|
+| [dsh-enhance](https://github.com/frankfurtlin/dsh-enhance) | Dotfiles by default in the right-Sidebar file tree, plus native previews for audio, video, fonts, AVIF/JFIF/APNG images and ZIP/JAR archives. | [![CI](https://github.com/frankfurtlin/dsh-enhance/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-enhance/actions/workflows/ci.yml) |
 | [dsh-gate](https://github.com/frankfurtlin/dsh-gate) | A single-user password gate in front of the harness — session cookies, SSE/WebSocket passthrough, settings inside DSH itself. | [![CI](https://github.com/frankfurtlin/dsh-gate/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-gate/actions/workflows/ci.yml) |
 | [dsh-kb](https://github.com/frankfurtlin/dsh-kb) | Knowledge base: hybrid search, a co-occurrence graph, and a wiki the model writes itself. | [![CI](https://github.com/frankfurtlin/dsh-kb/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-kb/actions/workflows/ci.yml) |
 | [dsh-webpilot](https://github.com/frankfurtlin/dsh-webpilot) | A real Chrome inside the host, driven by the agent; a login wall is handed to the human and picked up afterwards. | [![CI](https://github.com/frankfurtlin/dsh-webpilot/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-webpilot/actions/workflows/ci.yml) |
 | [dsh-pet](https://github.com/frankfurtlin/dsh-pet) | A capybara on the desktop that reacts to session state — approvals first, thinking second. | [![CI](https://github.com/frankfurtlin/dsh-pet/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-pet/actions/workflows/ci.yml) |
-| [dsh-creative-studio](https://github.com/frankfurtlin/dsh-creative-studio) | Writing, design and logo benches in a single panel. | [![CI](https://github.com/frankfurtlin/dsh-creative-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-creative-studio/actions/workflows/ci.yml) |
 | [dsh-wallstreet](https://github.com/frankfurtlin/dsh-wallstreet) | A-share market panel: indices, breadth, turnover, valuation. | [![CI](https://github.com/frankfurtlin/dsh-wallstreet/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-wallstreet/actions/workflows/ci.yml) |
 | [dsh-ziwei](https://github.com/frankfurtlin/dsh-ziwei) | Zi Wei Dou Shu charting, read by the agent. | [![CI](https://github.com/frankfurtlin/dsh-ziwei/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-ziwei/actions/workflows/ci.yml) |
-| [dsh-fun](https://github.com/frankfurtlin/dsh-fun) | One panel, three tabs — poker, mahjong, bartending — plus an AI coach that reads the current table. | [![CI](https://github.com/frankfurtlin/dsh-fun/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-fun/actions/workflows/ci.yml) |
-| [dsh-skin](https://github.com/frankfurtlin/dsh-skin) | Theme tokens and visual primitives for the rest of the set. | [![CI](https://github.com/frankfurtlin/dsh-skin/actions/workflows/ci.yml/badge.svg)](https://github.com/frankfurtlin/dsh-skin/actions/workflows/ci.yml) |
 
 ### Archived
 
-One project is here read-only: **[dsh-tavern](https://github.com/frankfurtlin/dsh-tavern)**
-(character-card roleplay, archived 2026-12-04). It worked, it just never got used — while it kept
-two systemd services, a Postgres instance and a vendored upstream app alive. Keeping the code is
-cheap; keeping the stack running was not. Better to say so than to leave a dead panel pretending
-to be maintained.
+These repositories are kept read-only:
+
+- **[dsh-tavern](https://github.com/frankfurtlin/dsh-tavern)** — character-card roleplay, archived 2026-12-04. It worked; it just never got used, while it kept two systemd services, a Postgres instance and a vendored upstream app alive.
+- **[dsh-fun](https://github.com/frankfurtlin/dsh-fun)** — poker, mahjong and bartending in one panel, archived 2026-12-10; the games now live in [games](https://github.com/frankfurtlin/games).
+- **[dsh-creative-studio](https://github.com/frankfurtlin/dsh-creative-studio)** — writing, design and logo benches, archived 2026-12-11; its work moved into standalone skills.
+- **[dsh-skin](https://github.com/frankfurtlin/dsh-skin)** — theme tokens and visual primitives, archived 2026-12-25.
 
 ### How I build
 
