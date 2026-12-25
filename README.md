@@ -64,6 +64,7 @@ These repositories are kept read-only:
 - **[dsh-fun](https://github.com/frankfurtlin/dsh-fun)** — poker, mahjong and bartending in one panel, archived 2026-12-10; the games now live in [games](https://github.com/frankfurtlin/games).
 - **[dsh-creative-studio](https://github.com/frankfurtlin/dsh-creative-studio)** — writing, design and logo benches, archived 2026-12-11; its work moved into standalone skills.
 - **[dsh-skin](https://github.com/frankfurtlin/dsh-skin)** — theme tokens and visual primitives, archived 2026-12-25.
+- **[dsh-mobile](https://github.com/frankfurtlin/dsh-mobile)** — the early Android WebView shell, archived and superseded by [dsh-pocket](https://github.com/frankfurtlin/dsh-pocket).
 
 ### How I build
 
